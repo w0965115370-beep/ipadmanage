@@ -17,18 +17,38 @@
   },
   "utcOffsetHours": 8,
   "historyDays": 14,
-  "_carts說明": "依 Jamf「使用者名稱」或「裝置名稱」裡的代號分車。prefix 要出現在名稱開頭或前後有 - _，例如 STU3-12、CIES-STU3-12；最後一段數字會當成車上的格號。kind：student 會列入待檢查與推播，teacher 只顯示。",
+  "_carts說明": "依 Jamf「使用者名稱」或「裝置名稱」裡的代號分車。prefix 要出現在名稱開頭或前後有 - _，例如 STU3-12、2車St-03；最後一段數字會當成車上的格號。kind：student 會列入待檢查與推播，teacher 只顯示。",
   "carts": [
-    { "prefix": "STU1", "label": "1、2 年級車", "kind": "student" },
-    { "prefix": "STU3", "label": "3 年級車", "kind": "student" },
-    { "prefix": "STU4", "label": "4 年級車", "kind": "student" },
-    { "prefix": "STU5", "label": "5 年級車", "kind": "student" },
-    { "prefix": "STU6", "label": "6 年級車", "kind": "student" },
-    { "prefix": "STU7", "label": "第七車（2024 新增）", "kind": "student" },
-    { "prefix": "ENG1", "label": "英文 1 車", "kind": "student" },
-    { "prefix": "ENG2", "label": "英文 2 車", "kind": "student" },
-    { "prefix": "ENG3", "label": "英文 3 車", "kind": "student" },
-    { "prefix": "TEA", "label": "老師機", "kind": "teacher" }
+    {
+      "prefix": "2車St",
+      "label": "2 號車",
+      "kind": "student"
+    },
+    {
+      "prefix": "St",
+      "label": "St 車（車別待確認）",
+      "kind": "student"
+    },
+    {
+      "prefix": "桃園精進",
+      "label": "桃園精進平板",
+      "kind": "student"
+    },
+    {
+      "prefix": "Teacher",
+      "label": "老師機",
+      "kind": "teacher"
+    },
+    {
+      "prefix": "iPad mini",
+      "label": "老師機（iPad mini）",
+      "kind": "teacher"
+    },
+    {
+      "prefix": "iPad",
+      "label": "未分車平板（依 iPad 編號）",
+      "kind": "student"
+    }
   ],
   "otherLabel": "其他"
 }

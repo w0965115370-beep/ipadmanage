@@ -137,8 +137,8 @@ def iso(t):
 def classify(username: str, name: str):
     key = (username or name or "").upper()
     for prefix, label, kind in CARTS:
-        if re.search(rf"(^|[-_]){prefix}[-_]", key) or key.startswith(prefix + "-"):
-            m = re.search(r"-(\d+)\s*$", key)
+        if re.search(rf"(^|[-_]){prefix}([-_ ]|\d)", key) or key.startswith(prefix + "-"):
+            m = re.search(r"[-\s](\d+)\s*$", key)  # 「St-15」「iPad 001」都取最後的數字當格號
             return prefix, label, kind, (int(m.group(1)) if m else None)
     return "OTHER", OTHER, "other", None
 
