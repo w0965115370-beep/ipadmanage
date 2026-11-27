@@ -1,12 +1,12 @@
 /**
  * iPad 電量監控站的「鬧鐘」
  * GitHub 內建的定時執行常延遲好幾小時，所以改由 Google 的定時觸發器
- * 每 15 分鐘請 GitHub 跑一次抓電量的流程（cagoooo/ipad-battery-monitor）。
+ * 每 15 分鐘請 GitHub 跑一次抓電量的流程（w0965115370-beep/ipadmanage）。
  *
  * GitHub 金鑰存在「指令碼屬性」GITHUB_TOKEN，不寫在程式碼裡。
  * 這把金鑰只有「啟動這個專案自動流程」的權限。
  */
-var REPO = 'cagoooo/ipad-battery-monitor';  // 別校請改成「你的 GitHub 帳號/專案名稱」
+var REPO = 'w0965115370-beep/ipadmanage';  // 別校請改成「你的 GitHub 帳號/專案名稱」
 var WORKFLOW = 'monitor.yml';
 var EVERY_MINUTES = 15;
 

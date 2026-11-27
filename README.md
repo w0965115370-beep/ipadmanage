@@ -2,7 +2,8 @@
 
 每 15 分鐘自動從 Jamf Pro 讀取全校 iPad 電量，找出可能「充電線沒插好或壞掉」的平板。不用每天登入 Jamf，打開網頁就知道今天要去檢查哪幾台。
 
-- 石門國小的正式網站：https://cagoooo.github.io/ipad-battery-monitor/
+- 潮音國小的網站：https://w0965115370-beep.github.io/ipadmanage/
+- 原始專案：石門國小阿凱老師的 [ipad-battery-monitor](https://github.com/cagoooo/ipad-battery-monitor)
 - 開源授權：MIT（可以自由使用、修改、分享，請保留 `LICENSE` 裡的原作者標示）
 - 不用架主機、不用付費：GitHub Actions 抓資料，GitHub Pages 放網頁，Google Apps Script 當鬧鐘
 
